@@ -361,6 +361,9 @@
     "definitions": [
         {
             "subName": "_black",
+            "partTones": [
+                "_gray"
+            ],
             "extraMaterialLists": [
                 [
                     "minecraft:dye:0:4",
@@ -370,6 +373,9 @@
         },
         {
             "subName": "_dark_gray",
+            "partTones": [
+                "_gray"
+            ],
             "extraMaterialLists": [
                 [
                     "minecraft:dye:8:4",
@@ -379,6 +385,9 @@
         },
         {
             "subName": "_light_gray",
+            "partTones": [
+                "_gray"
+            ],
             "extraMaterialLists": [
                 [
                     "minecraft:dye:7:4",
@@ -388,6 +397,9 @@
         },
         {
             "subName": "_white",
+            "partTones": [
+                "_gray"
+            ],
             "extraMaterialLists": [
                 [
                     "minecraft:dye:15:5"
@@ -396,6 +408,9 @@
         },
         {
             "subName": "_camo_desert",
+            "partTones": [
+                "_gray"
+            ],
             "extraMaterialLists": [
                 [
                     "minecraft:dye:11:5",
@@ -405,6 +420,9 @@
         },
         {
             "subName": "_camo_forest",
+            "partTones": [
+                "_gray"
+            ],
             "extraMaterialLists": [
                 [
                     "minecraft:dye:2:5",
@@ -414,6 +432,9 @@
         },
         {
             "subName": "_camo_plains",
+            "partTones": [
+                "_gray"
+            ],
             "extraMaterialLists": [
                 [
                     "minecraft:dye:2:5",
@@ -423,6 +444,9 @@
         },
         {
             "subName": "_camo_red_desert",
+            "partTones": [
+                "_gray"
+            ],
             "extraMaterialLists": [
                 [
                     "minecraft:dye:1:5",
@@ -432,6 +456,9 @@
         },
         {
             "subName": "_camo_snow",
+            "partTones": [
+                "_gray"
+            ],
             "extraMaterialLists": [
                 [
                     "minecraft:dye:15:5",

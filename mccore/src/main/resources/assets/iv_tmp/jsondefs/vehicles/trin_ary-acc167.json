@@ -699,6 +699,9 @@
     "definitions": [
         {
             "subName": "_deepblack",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin ACC 167 - Deep Black paint, Gray Interior",
             "extraMaterialLists": [
                 [
@@ -709,6 +712,9 @@
         },
         {
             "subName": "_tungsten",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin ACC 167 - Tungsten paint, Gray Interior",
             "extraMaterialLists": [
                 [
@@ -719,6 +725,9 @@
         },
         {
             "subName": "_glacierwhite",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin ACC 167 - Glacier White paint, Gray Interior",
             "extraMaterialLists": [
                 [
@@ -729,6 +738,9 @@
         },
         {
             "subName": "_militarygreen",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin ACC 167 - Military Green paint, Gray Interior",
             "extraMaterialLists": [
                 [
@@ -739,6 +751,9 @@
         },
         {
             "subName": "_camo_desert",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin ACC 167 - Desert Camouflage, Gray Interior",
             "extraMaterialLists": [
                 [
@@ -748,6 +763,9 @@
         },
         {
             "subName": "_camo_badland",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin ACC 167 - Badland Camouflage, Gray Interior",
             "extraMaterialLists": [
                 [
@@ -757,6 +775,9 @@
         },
         {
             "subName": "_camo_forest",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin ACC 167 - Forest Camouflage, Gray Interior",
             "extraMaterialLists": [
                 [
@@ -766,6 +787,9 @@
         },
         {
             "subName": "_camo_plain",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin ACC 167 - Plain Camouflage, Gray Interior",
             "extraMaterialLists": [
                 [
@@ -775,6 +799,9 @@
         },
         {
             "subName": "_camo_snow",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin ACC 167 - Snow Camouflage, Gray Interior",
             "extraMaterialLists": [
                 [

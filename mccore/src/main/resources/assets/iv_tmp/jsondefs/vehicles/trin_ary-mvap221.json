@@ -1218,6 +1218,9 @@
   "definitions": [
     {
       "subName": "_deepblack",
+            "partTones": [
+                "_gray"
+            ],
       "name": "Trin MVAP 221 - Deep Black paint, Gray Interior",
       "extraMaterialLists": [
         [
@@ -1228,6 +1231,9 @@
     },
     {
       "subName": "_tungsten",
+            "partTones": [
+                "_gray"
+            ],
       "name": "Trin MVAP 221 - Tungsten paint, Gray Interior",
       "extraMaterialLists": [
         [
@@ -1238,6 +1244,9 @@
     },
     {
       "subName": "_glacierwhite",
+            "partTones": [
+                "_gray"
+            ],
       "name": "Trin MVAP 221 - Glacier White paint, Gray Interior",
       "extraMaterialLists": [
         [
@@ -1248,6 +1257,9 @@
     },
     {
       "subName": "_militarygreen",
+            "partTones": [
+                "_gray"
+            ],
       "name": "Trin MVAP 221 - Military Green paint, Gray Interior",
       "extraMaterialLists": [
         [
@@ -1258,6 +1270,9 @@
     },
     {
       "subName": "_camo_desert",
+            "partTones": [
+                "_gray"
+            ],
       "name": "Trin MVAP 221 - Desert Camouflage, Gray Interior",
       "extraMaterialLists": [
         [
@@ -1267,6 +1282,9 @@
     },
     {
       "subName": "_camo_badland",
+            "partTones": [
+                "_gray"
+            ],
       "name": "Trin MVAP 221 - Badland Camouflage, Gray Interior",
       "extraMaterialLists": [
         [
@@ -1276,6 +1294,9 @@
     },
     {
       "subName": "_camo_forest",
+            "partTones": [
+                "_gray"
+            ],
       "name": "Trin MVAP 221 - Forest Camouflage, Gray Interior",
       "extraMaterialLists": [
         [
@@ -1285,6 +1306,9 @@
     },
     {
       "subName": "_camo_plain",
+            "partTones": [
+                "_gray"
+            ],
       "name": "Trin MVAP 221 - Plain Camouflage, Gray Interior",
       "extraMaterialLists": [
         [
@@ -1294,6 +1318,9 @@
     },
     {
       "subName": "_camo_snow",
+            "partTones": [
+                "_gray"
+            ],
       "name": "Trin MVAP 221 - Snow Camouflage, Gray Interior",
       "extraMaterialLists": [
         [
